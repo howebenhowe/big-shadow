@@ -5,6 +5,13 @@ hero:
   text: "A creative prose writing workshop"
 ---
 
+::: danger 11/30/2026
+
+# next workshop date TBD
+
+Between illness and a move, I'm not sure when to set the December workshop. If you have strong opinions on the matter, please write! Meantime, I will plan and coordinate for either a mid-December workshop or else skip this month.
+:::
+
 ::: warning 10/31/2026
 
 # evolving format
